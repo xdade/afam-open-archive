@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "afam-archive-isidata"
+version = "0.2.0"
+description = "ISIDATA provider for AFAM Open Archive"
+license = {text = "MIT"}
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+requires-python = ">=3.11"
+dependencies = ["afam-open-archive>=0.2,<0.3"]
+[project.entry-points."afam_archive.providers"]
+isidata = "afam_archive_isidata:Isidata"
